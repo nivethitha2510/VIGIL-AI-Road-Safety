@@ -1,0 +1,1 @@
+{"video": "test_videos/vtest.avi", "frames": 200, "frames_with_detections": 200, "boxes": {"pedestrian": 1174}, "unique_ids": {"pedestrian": 15}, "fps": 13.2, "median_ms": 73}

@@ -1,0 +1,96 @@
+1
+00:00:00,600 --> 00:00:05,369
+Road accidents involving pedestrians and two-wheeler riders are a serious
+
+2
+00:00:05,369 --> 00:00:09,942
+safety concern. VIGIL aims to identify potential collision risks early
+
+3
+00:00:09,942 --> 00:00:11,772
+and alert nearby road users.
+
+4
+00:00:15,600 --> 00:00:19,223
+VIGIL is designed to use a roadside camera connected to
+
+5
+00:00:19,223 --> 00:00:23,439
+an AI powered processing system. When a potential collision risk
+
+6
+00:00:23,439 --> 00:00:27,128
+is identified, the system sends an alert to the roadside
+
+7
+00:00:27,128 --> 00:00:28,248
+warning hardware.
+
+8
+00:00:35,600 --> 00:00:39,831
+Using computer vision, VIGIL is built to detect pedestrians and
+
+9
+00:00:39,831 --> 00:00:45,070
+motorcycles. Object tracking helps the system understand their movement across
+
+10
+00:00:45,070 --> 00:00:45,944
+video frames.
+
+11
+00:00:55,600 --> 00:00:59,419
+VIGIL analyses the movement of both road users and checks
+
+12
+00:00:59,419 --> 00:01:03,909
+for potential path conflicts. When the estimated risk becomes high,
+
+13
+00:01:03,909 --> 00:01:05,920
+it generates an early warning.
+
+14
+00:01:20,600 --> 00:01:25,093
+The dashboard displays the detected objects and current risk level.
+
+15
+00:01:25,093 --> 00:01:29,117
+When a high risk situation is identified, the warning system
+
+16
+00:01:29,117 --> 00:01:30,928
+is automatically activated.
+
+17
+00:01:45,600 --> 00:01:49,214
+In the planned hardware setup, the alert is sent to
+
+18
+00:01:49,214 --> 00:01:53,750
+an ESP32 controller, which activates the LED warning display and
+
+19
+00:01:53,750 --> 00:01:58,499
+audio alarm. This warns riders without requiring a special receiver
+
+20
+00:01:58,499 --> 00:01:59,704
+on their vehicle.
+
+21
+00:02:10,600 --> 00:02:15,136
+Once the risk condition disappears, the warning is reset automatically
+
+22
+00:02:15,136 --> 00:02:18,052
+and the system continues monitoring the road.
+
+23
+00:02:30,600 --> 00:02:35,308
+VIGIL combines AI based detection, movement analysis and roadside warning
+
+24
+00:02:35,308 --> 00:02:40,016
+technology to support safer roads for pedestrians and two-wheeler riders.
+
